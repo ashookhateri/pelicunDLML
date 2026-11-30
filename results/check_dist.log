@@ -1,0 +1,132 @@
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /tmp/tmpr8b2kb2m/venv/bin/python -m pip install --upgrade pip
+{"version": "0.1.0rc1", "modules": 18, "dlml_csv": 23, "python": "3.12.16", "platform": "Linux-6.12.110+-aarch64-with-glibc2.41", "pelicundlml": "0.1.0rc1", "numpy": "2.5.5", "scipy": "1.18.1", "pandas": "2.3.3", "numexpr": "2.14.2", "jsonschema": "4.26.0", "mvn_backend": "public"}
+usage: __main__.py [-h] {regional_sim,dlml} ...
+
+Main command-line interface for Pelicun.
+
+positional arguments:
+  {regional_sim,dlml}  Available subcommands
+    regional_sim       Perform a regional-scale disaster impact simulation.
+    dlml               Explain how DLML (Damage and Loss Model Library) data
+                       is managed.
+
+options:
+  -h, --help           show this help message and exit
+
+Examples:
+  Regional Simulation:
+    pelicun regional_sim                          # Use default config file (inputRWHALE.json)
+    pelicun regional_sim my_config.json           # Use custom config file
+    pelicun regional_sim -n 4                     # Use 4 CPU cores with default config
+    pelicun regional_sim my_config.json -n 8      # Use custom config with 8 CPU cores
+
+  DLML Data Management:
+    pelicun dlml                                  # Explain how DLML data is managed
+
+  Getting Help:
+    pelicun --help                                # Show this help message
+    pelicun regional_sim --help                   # Show regional_sim specific help
+    pelicun dlml --help                           # Show dlml specific help
+usage: dlml [-h] {explorer,list,info} ...
+
+Damage and Loss Model Library command-line interface.
+
+positional arguments:
+  {explorer,list,info}
+    explorer            launch the DLML Explorer web app
+    list                list the packaged datasets and their collections
+    info                show a dataset's collections and model counts
+
+options:
+  -h, --help            show this help message and exit
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 18%]
+........................................................................ [ 37%]
+........................................................................ [ 56%]
+........................................................................ [ 75%]
+........................................................................ [ 94%]
+.....................                                                    [100%]
+=============================== warnings summary ===============================
+pelicundlml/tests/dl_calculation/e7/test_e7.py::test_dl_calculation_7
+  /tmp/tmpr8b2kb2m/venv/lib/python3.12/site-packages/pelicundlml/model/damage_model.py:466: PelicunWarning: 
+           [31mThe damage model does not provide damage information for the following component(s) in the asset model: ['structural.107.RES1.FIA.two_floors.no_basement.a_zone'].[0m
+  
+    self.log.warning(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+381 passed, 1 warning in 15.82s
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /tmp/tmptrsqrz53/venv/bin/python -m pip install --upgrade pip
+{"version": "0.1.0rc1", "modules": 18, "dlml_csv": 23, "python": "3.12.16", "platform": "Linux-6.12.110+-aarch64-with-glibc2.41", "pelicundlml": "0.1.0rc1", "numpy": "2.5.5", "scipy": "1.18.1", "pandas": "2.3.3", "numexpr": "2.14.2", "jsonschema": "4.26.0", "mvn_backend": "public"}
+usage: __main__.py [-h] {regional_sim,dlml} ...
+
+Main command-line interface for Pelicun.
+
+positional arguments:
+  {regional_sim,dlml}  Available subcommands
+    regional_sim       Perform a regional-scale disaster impact simulation.
+    dlml               Explain how DLML (Damage and Loss Model Library) data
+                       is managed.
+
+options:
+  -h, --help           show this help message and exit
+
+Examples:
+  Regional Simulation:
+    pelicun regional_sim                          # Use default config file (inputRWHALE.json)
+    pelicun regional_sim my_config.json           # Use custom config file
+    pelicun regional_sim -n 4                     # Use 4 CPU cores with default config
+    pelicun regional_sim my_config.json -n 8      # Use custom config with 8 CPU cores
+
+  DLML Data Management:
+    pelicun dlml                                  # Explain how DLML data is managed
+
+  Getting Help:
+    pelicun --help                                # Show this help message
+    pelicun regional_sim --help                   # Show regional_sim specific help
+    pelicun dlml --help                           # Show dlml specific help
+usage: dlml [-h] {explorer,list,info} ...
+
+Damage and Loss Model Library command-line interface.
+
+positional arguments:
+  {explorer,list,info}
+    explorer            launch the DLML Explorer web app
+    list                list the packaged datasets and their collections
+    info                show a dataset's collections and model counts
+
+options:
+  -h, --help            show this help message and exit
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 18%]
+........................................................................ [ 37%]
+........................................................................ [ 56%]
+........................................................................ [ 75%]
+........................................................................ [ 94%]
+.....................                                                    [100%]
+=============================== warnings summary ===============================
+pelicundlml/tests/dl_calculation/e7/test_e7.py::test_dl_calculation_7
+  /tmp/tmptrsqrz53/venv/lib/python3.12/site-packages/pelicundlml/model/damage_model.py:466: PelicunWarning: 
+           [31mThe damage model does not provide damage information for the following component(s) in the asset model: ['structural.107.RES1.FIA.two_floors.no_basement.a_zone'].[0m
+  
+    self.log.warning(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+381 passed, 1 warning in 15.73s
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 33%]
+..........................................................s............. [ 66%]
+........................................................................ [ 99%]
+.                                                                        [100%]
+216 passed, 1 skipped in 27.00s
+OK pelicundlml-0.1.0rc1-py3-none-any.whl
+OK pelicundlml-0.1.0rc1.tar.gz

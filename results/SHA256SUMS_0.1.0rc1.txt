@@ -1,0 +1,2 @@
+e3b016e181f7be95078e51bfb4ac204751dfbb38de340f534c59761e2ae756f3  pelicundlml-0.1.0rc1-py3-none-any.whl
+bafbf29f066d66c9e827186d9d5b6c949d6c4b11ce82e899d6cf43990869ca43  pelicundlml-0.1.0rc1.tar.gz
