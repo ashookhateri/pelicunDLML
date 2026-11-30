@@ -34,6 +34,8 @@ CELLS = [
     ('3.13', '1.15.3', [], {}, ''),
     ('3.13', '1.18.1', [], {}, ''),
     ('3.14', '1.18.1', [], {}, ''),
+    # no cp315 wheels for pandas 2.3.3 / numexpr 2.14.2 yet: prebuilt env, see docs/python315.md
+    ('3.15', '1.18.1', [], {}, 'deps built from source'),
 ]
 
 
@@ -47,11 +49,19 @@ def run_cell(py: str, scipy: str, extra: list[str], envvars: dict, label: str) -
     venv = ENVS / name
     res = {'python': py, 'scipy': scipy, 'label': label, 'cell': name}
     t0 = time.time()
-    rc, out = sh(['uv', 'venv', '-q', '--clear', '-p', py, str(venv)])
-    if rc:
-        return res | {'status': 'python unavailable', 'detail': out[-600:]}
-    py_exe = str(venv / 'bin' / 'python')
-    rc, out = sh(['uv', 'pip', 'install', '-q', '--python', py_exe, f'scipy=={scipy}', '-e', '.[test]', *extra])
+    prebuilt = ROOT.parent / 'envs' / f'py{py.replace(".", "")}'
+    if 'source' in label:
+        if not (prebuilt / 'bin' / 'python').exists():
+            return res | {'status': 'install failed', 'detail': 'build the env first (docs/python315.md)'}
+        venv = prebuilt
+        py_exe = str(venv / 'bin' / 'python')
+        rc, out = sh(['uv', 'pip', 'install', '-q', '--python', py_exe, '--no-deps', '-e', '.'])
+    else:
+        rc, out = sh(['uv', 'venv', '-q', '--clear', '-p', py, str(venv)])
+        if rc:
+            return res | {'status': 'python unavailable', 'detail': out[-600:]}
+        py_exe = str(venv / 'bin' / 'python')
+        rc, out = sh(['uv', 'pip', 'install', '-q', '--python', py_exe, f'scipy=={scipy}', '-e', '.[test]', *extra])
     if rc:
         return res | {'status': 'install failed', 'detail': out[-1500:], 'seconds': round(time.time() - t0)}
     rc, out = sh([py_exe, '-c', 'import json,pelicundlml.compat as c;print(json.dumps(c.versions()))'])

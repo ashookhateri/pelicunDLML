@@ -7,7 +7,7 @@
   "versions": {
    "python": "3.10.22",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.2.6",
    "scipy": "1.15.3",
    "pandas": "2.3.3",
@@ -15,7 +15,7 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "935 passed, 1 warning in 70.79s (0:01:10)",
+  "summary": "1020 passed, 1 warning in 113.03s (0:01:53)",
   "failures": [],
   "suites": {
    "pelicun": {
@@ -25,11 +25,11 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 132
+    "passed": 217
    }
   },
   "status": "pass",
-  "seconds": 105
+  "seconds": 142
  },
  "py3.11-scipy1.15.3": {
   "python": "3.11",
@@ -39,7 +39,7 @@
   "versions": {
    "python": "3.11.18",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.4.6",
    "scipy": "1.15.3",
    "pandas": "2.3.3",
@@ -47,7 +47,7 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "935 passed, 1 warning in 96.64s (0:01:36)",
+  "summary": "1020 passed, 1 warning in 94.34s (0:01:34)",
   "failures": [],
   "suites": {
    "pelicun": {
@@ -57,11 +57,11 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 132
+    "passed": 217
    }
   },
   "status": "pass",
-  "seconds": 125
+  "seconds": 120
  },
  "py3.11-scipy1.17.1": {
   "python": "3.11",
@@ -71,7 +71,7 @@
   "versions": {
    "python": "3.11.18",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.4.6",
    "scipy": "1.17.1",
    "pandas": "2.3.3",
@@ -79,7 +79,7 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "934 passed, 1 skipped, 1 warning in 56.90s",
+  "summary": "1019 passed, 1 skipped, 1 warning in 83.57s (0:01:23)",
   "failures": [],
   "suites": {
    "pelicun": {
@@ -89,12 +89,12 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 131,
+    "passed": 216,
     "skipped": 1
    }
   },
   "status": "pass",
-  "seconds": 85
+  "seconds": 110
  },
  "py3.12-scipy1.15.3-legacy_Fortran_MVN": {
   "python": "3.12",
@@ -104,7 +104,7 @@
   "versions": {
    "python": "3.12.16",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.4.6",
    "scipy": "1.15.3",
    "pandas": "2.3.3",
@@ -112,7 +112,7 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "934 passed, 1 skipped, 1 warning in 61.72s (0:01:01)",
+  "summary": "934 passed, 86 skipped, 1 warning in 103.30s (0:01:43)",
   "failures": [],
   "suites": {
    "pelicun": {
@@ -123,11 +123,11 @@
    },
    "numerical": {
     "passed": 131,
-    "skipped": 1
+    "skipped": 86
    }
   },
   "status": "pass",
-  "seconds": 89
+  "seconds": 129
  },
  "py3.12-scipy1.18.1": {
   "python": "3.12",
@@ -137,7 +137,7 @@
   "versions": {
    "python": "3.12.16",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.5.5",
    "scipy": "1.18.1",
    "pandas": "2.3.3",
@@ -145,7 +145,7 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "934 passed, 1 skipped, 1 warning in 63.36s (0:01:03)",
+  "summary": "1019 passed, 1 skipped, 1 warning in 112.49s (0:01:52)",
   "failures": [],
   "suites": {
    "pelicun": {
@@ -155,12 +155,12 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 131,
+    "passed": 216,
     "skipped": 1
    }
   },
   "status": "pass",
-  "seconds": 90
+  "seconds": 139
  },
  "py3.13-scipy1.15.3": {
   "python": "3.13",
@@ -170,7 +170,7 @@
   "versions": {
    "python": "3.13.5",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.4.6",
    "scipy": "1.15.3",
    "pandas": "2.3.3",
@@ -178,7 +178,7 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "935 passed, 1 warning in 71.00s (0:01:10)",
+  "summary": "1020 passed, 1 warning in 117.54s (0:01:57)",
   "failures": [],
   "suites": {
    "pelicun": {
@@ -188,11 +188,11 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 132
+    "passed": 217
    }
   },
   "status": "pass",
-  "seconds": 104
+  "seconds": 146
  },
  "py3.13-scipy1.18.1": {
   "python": "3.13",
@@ -202,7 +202,7 @@
   "versions": {
    "python": "3.13.5",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.5.5",
    "scipy": "1.18.1",
    "pandas": "2.3.3",
@@ -210,11 +210,8 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "2 failed, 1017 passed, 1 skipped, 1 warning in 207.86s (0:03:27)",
-  "failures": [
-   "FAILED tests/numerical/test_mvn_validation.py::test_structured_matrices_vs_monte_carlo[ar1_0.7-8]",
-   "FAILED tests/numerical/test_mvn_validation.py::test_structured_matrices_vs_monte_carlo[ar1_-0.6-10]"
-  ],
+  "summary": "1019 passed, 1 skipped, 1 warning in 130.38s (0:02:10)",
+  "failures": [],
   "suites": {
    "pelicun": {
     "passed": 381
@@ -223,13 +220,12 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 214,
-    "skipped": 1,
-    "error": 2
+    "passed": 216,
+    "skipped": 1
    }
   },
-  "status": "fail",
-  "seconds": 244
+  "status": "pass",
+  "seconds": 167
  },
  "py3.14-scipy1.18.1": {
   "python": "3.14",
@@ -239,7 +235,7 @@
   "versions": {
    "python": "3.14.10",
    "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
-   "pelicundlml": "0.1.0.dev0",
+   "pelicundlml": "0.1.0rc1",
    "numpy": "2.5.5",
    "scipy": "1.18.1",
    "pandas": "2.3.3",
@@ -247,10 +243,8 @@
    "jsonschema": "4.26.0",
    "mvn_backend": "public"
   },
-  "summary": "1 failed, 1018 passed, 1 skipped, 1 warning in 283.19s (0:04:43)",
-  "failures": [
-   "FAILED tests/numerical/test_mvn_validation.py::test_structured_matrices_vs_monte_carlo[ar1_-0.6-10]"
-  ],
+  "summary": "1019 passed, 1 skipped, 1 warning in 126.54s (0:02:06)",
+  "failures": [],
   "suites": {
    "pelicun": {
     "passed": 381
@@ -259,12 +253,44 @@
     "passed": 422
    },
    "numerical": {
-    "passed": 215,
-    "skipped": 1,
-    "error": 1
+    "passed": 216,
+    "skipped": 1
    }
   },
-  "status": "fail",
-  "seconds": 451
+  "status": "pass",
+  "seconds": 164
+ },
+ "py3.15-scipy1.18.1-deps_built_from_source": {
+  "python": "3.15",
+  "scipy": "1.18.1",
+  "label": "deps built from source",
+  "cell": "py3.15-scipy1.18.1-deps_built_from_source",
+  "versions": {
+   "python": "3.15.2",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0rc1",
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "1019 passed, 1 skipped, 1 warning in 146.08s (0:02:26)",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 216,
+    "skipped": 1
+   }
+  },
+  "status": "pass",
+  "seconds": 211
  }
 }
