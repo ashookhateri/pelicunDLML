@@ -1,0 +1,272 @@
+{
+ "py3.10-scipy1.15.3": {
+  "python": "3.10",
+  "scipy": "1.15.3",
+  "label": "",
+  "cell": "py3.10-scipy1.15.3",
+  "versions": {
+   "python": "3.10.22",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.2.6",
+   "scipy": "1.15.3",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.1",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "935 passed, 1 warning in 53.13s",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 132
+   }
+  },
+  "status": "pass",
+  "seconds": 80
+ },
+ "py3.11-scipy1.15.3": {
+  "python": "3.11",
+  "scipy": "1.15.3",
+  "label": "",
+  "cell": "py3.11-scipy1.15.3",
+  "versions": {
+   "python": "3.11.18",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.4.6",
+   "scipy": "1.15.3",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "935 passed, 1 warning in 54.53s",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 132
+   }
+  },
+  "status": "pass",
+  "seconds": 84
+ },
+ "py3.11-scipy1.17.1": {
+  "python": "3.11",
+  "scipy": "1.17.1",
+  "label": "",
+  "cell": "py3.11-scipy1.17.1",
+  "versions": {
+   "python": "3.11.18",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.4.6",
+   "scipy": "1.17.1",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "934 passed, 1 skipped, 1 warning in 56.84s",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 131,
+    "skipped": 1
+   }
+  },
+  "status": "pass",
+  "seconds": 82
+ },
+ "py3.12-scipy1.15.3-legacy_Fortran_MVN": {
+  "python": "3.12",
+  "scipy": "1.15.3",
+  "label": "legacy Fortran MVN",
+  "cell": "py3.12-scipy1.15.3-legacy_Fortran_MVN",
+  "versions": {
+   "python": "3.12.16",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.4.6",
+   "scipy": "1.15.3",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "934 passed, 1 skipped, 1 warning in 51.12s",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 131,
+    "skipped": 1
+   }
+  },
+  "status": "pass",
+  "seconds": 77
+ },
+ "py3.12-scipy1.18.1": {
+  "python": "3.12",
+  "scipy": "1.18.1",
+  "label": "",
+  "cell": "py3.12-scipy1.18.1",
+  "versions": {
+   "python": "3.12.16",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "934 passed, 1 skipped, 1 warning in 72.72s (0:01:12)",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 131,
+    "skipped": 1
+   }
+  },
+  "status": "pass",
+  "seconds": 101
+ },
+ "py3.13-scipy1.15.3": {
+  "python": "3.13",
+  "scipy": "1.15.3",
+  "label": "",
+  "cell": "py3.13-scipy1.15.3",
+  "versions": {
+   "python": "3.13.5",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.4.6",
+   "scipy": "1.15.3",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "935 passed, 1 warning in 60.71s (0:01:00)",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 132
+   }
+  },
+  "status": "pass",
+  "seconds": 84
+ },
+ "py3.13-scipy1.18.1": {
+  "python": "3.13",
+  "scipy": "1.18.1",
+  "label": "",
+  "cell": "py3.13-scipy1.18.1",
+  "versions": {
+   "python": "3.13.5",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "934 passed, 1 skipped, 1 warning in 53.81s",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 131,
+    "skipped": 1
+   }
+  },
+  "status": "pass",
+  "seconds": 80
+ },
+ "py3.14-scipy1.18.1": {
+  "python": "3.14",
+  "scipy": "1.18.1",
+  "label": "",
+  "cell": "py3.14-scipy1.18.1",
+  "versions": {
+   "python": "3.14.10",
+   "platform": "Linux-6.12.110+-aarch64-with-glibc2.41",
+   "pelicundlml": "0.1.0.dev0",
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "pandas": "2.3.3",
+   "numexpr": "2.14.2",
+   "jsonschema": "4.26.0",
+   "mvn_backend": "public"
+  },
+  "summary": "934 passed, 1 skipped, 1 warning in 54.95s",
+  "failures": [],
+  "suites": {
+   "pelicun": {
+    "passed": 381
+   },
+   "dlml": {
+    "passed": 422
+   },
+   "numerical": {
+    "passed": 131,
+    "skipped": 1
+   }
+  },
+  "status": "pass",
+  "seconds": 82
+ },
+ "py3.15-scipy1.18.1-as_declared_pandas_3_": {
+  "python": "3.15",
+  "scipy": "1.18.1",
+  "label": "as declared (pandas<3)",
+  "cell": "py3.15-scipy1.18.1-as_declared_pandas_3_",
+  "status": "install failed",
+  "detail": ").\n\n                 You can read more about \"package discovery\" on setuptools documentation page:\n\n                 - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html\n\n                 If you don't want 'numexpr.win32' to be distributed and are\n                 already explicitly excluding 'numexpr.win32' via\n                 `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,\n                 you can try to use `exclude_package_data`, or `include-package-data=False` in\n                 combination with a more fine grained `package-data` configuration.\n\n                 You can read more about \"package data files\" on setuptools documentation page:\n\n                 - https://setuptools.pypa.io/en/latest/userguide/datafiles.html\n\n\n                 [^1]: For Python, any directory (with suitable naming) can be imported,\n                       even if it does not contain any `.py` files.\n                       On the other hand, currently there is no concept of package data\n                       directory, all directories are treated like packages.\n                 ********************************************************************************\n\n         !!\n           check.warn(importable)\n         error: [Errno 2] No such file or directory: 'c++'\n\nhint: `numexpr` (v2.14.2) was included because `pelicundlml` (v0.1.0.dev0) depends on `numexpr`\n\nhint: Build failures usually indicate a problem with the package or the build environment\n",
+  "seconds": 9
+ }
+}

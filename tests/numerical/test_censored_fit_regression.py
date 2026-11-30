@@ -29,13 +29,10 @@ REF = json.loads((Path(__file__).parent / 'data' / 'censored_fit_legacy_mvndst.j
 
 
 def _samples():
-    rng = np.random.default_rng(7)
-    for n, rho, N in [(2, 0.6, 300), (3, 0.5, 400), (4, 0.3, 400)]:
-        R = np.full((n, n), rho) + np.eye(n) * (1 - rho)
-        z = rng.multivariate_normal(np.zeros(n), R, size=N)
-        x = np.exp(0.4 * z)
-        keep = np.all((x > 0.6) & (x < 1.9), axis=1)
-        yield n, x[keep].T.copy(), int((~keep).sum())
+    # the samples are stored in the reference file: NumPy's
+    # multivariate_normal stream is not guaranteed across NumPy versions
+    for r in REF:
+        yield r['n'], np.asarray(r['sample']), r['censored']
 
 
 @pytest.mark.parametrize('k', range(3))

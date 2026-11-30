@@ -46,6 +46,7 @@ def test_matches_original_mvndst(case: int) -> None:
     assert err >= 0
 
 
+@pytest.mark.skipif(mvn.BACKEND == 'legacy', reason='the original Fortran MVNDST is randomized, not repeatable')
 def test_repeatable() -> None:
     c = REF[-1]
     n = c['n']
