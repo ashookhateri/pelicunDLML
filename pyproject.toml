@@ -1,22 +1,28 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pelicunDLML"
-version = "0.1.0.dev0"
+version = "0.1.0rc1"
 description = "pelicun and the SimCenter Damage and Loss Model Library merged into one package"
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "BSD-3-Clause"}
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "LICENSES/*.txt"]
 authors = [{name = "PelicunDLML contributors"}]
 maintainers = [{name = "PelicunDLML contributors"}]
 keywords = ["pelicun", "dlml", "fema-p-58", "hazus", "fragility", "seismic-loss", "natural-hazards"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: BSD License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Scientific/Engineering",
 ]
 # Upper caps are only kept where a release has not been validated yet.

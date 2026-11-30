@@ -1,0 +1,8 @@
+py3.10-scipy1.15.3 pass 935 passed, 1 warning in 70.79s (0:01:10)
+py3.11-scipy1.15.3 pass 935 passed, 1 warning in 96.64s (0:01:36)
+py3.11-scipy1.17.1 pass 934 passed, 1 skipped, 1 warning in 56.90s
+py3.12-scipy1.15.3-legacy_Fortran_MVN pass 934 passed, 1 skipped, 1 warning in 61.72s (0:01:01)
+py3.12-scipy1.18.1 pass 934 passed, 1 skipped, 1 warning in 63.36s (0:01:03)
+py3.13-scipy1.15.3 pass 935 passed, 1 warning in 71.00s (0:01:10)
+py3.13-scipy1.18.1 fail 2 failed, 1017 passed, 1 skipped, 1 warning in 207.86s (0:03:27)
+py3.14-scipy1.18.1 fail 1 failed, 1018 passed, 1 skipped, 1 warning in 283.19s (0:04:43)

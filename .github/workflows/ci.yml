@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: py${{ matrix.python }} / SciPy ${{ matrix.scipy }}${{ matrix.backend == 'legacy' && ' / Fortran MVN' || '' }} / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ['3.10', '3.11', '3.12', '3.13', '3.14']
+        scipy: ['1.15.3', '1.18.1']
+        backend: [public]
+        exclude:
+          - {python: '3.10', scipy: '1.18.1'}   # SciPy 1.18 needs Python >= 3.12
+          - {python: '3.11', scipy: '1.18.1'}
+          - {python: '3.14', scipy: '1.15.3'}   # SciPy 1.15 has no cp314 wheels
+        include:
+          - {os: ubuntu-latest, python: '3.11', scipy: '1.17.1', backend: public}
+          - {os: ubuntu-latest, python: '3.12', scipy: '1.15.3', backend: legacy}
+          - {os: windows-latest, python: '3.12', scipy: '1.18.1', backend: public}
+          - {os: macos-latest, python: '3.13', scipy: '1.18.1', backend: public}
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PELICUNDLML_MVN_BACKEND: ${{ matrix.backend }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: uv pip install "scipy==${{ matrix.scipy }}" -e ".[test]"
+      - name: Versions
+        run: python -c "import json, pelicundlml.compat as c; print(json.dumps(c.versions(), indent=1))"
+      - name: Tests (pelicun 381 + DLML 422 + numerical)
+        run: python -m pytest pelicundlml/tests tests -n auto -p no:cacheprovider -rfE --junitxml=junit.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: junit-${{ matrix.os }}-py${{ matrix.python }}-scipy${{ matrix.scipy }}-${{ matrix.backend }}
+          path: junit.xml
+
+  legacy-names:
+    name: legacy import names (original pelicun tests)
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: '3.12'
+      - run: python tools/make_legacy.py && git diff --exit-code legacy/
+      - run: uv pip install -e ".[test]" ./legacy/pelicundlml-legacy-pelicun ./legacy/pelicundlml-legacy-dlml
+      - run: python tools/check_legacy.py
+
+  package:
+    name: build and install sdist + wheel in a clean environment
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: '3.12'
+      - run: uv build --out-dir dist
+      - run: python tools/check_dist.py dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/

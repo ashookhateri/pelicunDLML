@@ -7,3 +7,6 @@ dist/
 results/*.xml
 legacy/*/build/
 legacy/*/*.egg-info/
+legacy/*/build/
+legacy/*/*.egg-info/
+dist/

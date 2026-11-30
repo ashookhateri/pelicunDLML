@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pelicundlml-legacy-dlml"
-version = "0.1.0.dev0"
+version = "0.1.0rc1"
 description = "Optional legacy import name `dlml` for pelicunDLML (simcenter-dlml 3.x API)"
 requires-python = ">=3.10"
 license = {text = "BSD-3-Clause"}
-dependencies = ["pelicunDLML==0.1.0.dev0"]
+dependencies = ["pelicunDLML==0.1.0rc1"]
 
 [project.scripts]
 dlml = "dlml.cli:main"

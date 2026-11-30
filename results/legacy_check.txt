@@ -1,0 +1,35 @@
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [ 18%]
+...........................................................F............ [ 37%]
+........................................................................ [ 56%]
+........................................................................ [ 75%]
+........................................................................ [ 94%]
+.....................                                                    [100%]
+=================================== FAILURES ===================================
+_____________________________ test_run_input_specs _____________________________
+[gw2] linux -- Python 3.12.16 /workspace/work/pelicunx/envs/legacy312/bin/python
+
+    def test_run_input_specs() -> None:
+>       assert Path(base.pelicun_path).name == 'pelicun'
+E       AssertionError: assert 'pelicundlml' == 'pelicun'
+E         
+E         - pelicun
+E         + pelicundlml
+E         ?        ++++
+
+pelicun/tests/basic/test_base.py:977: AssertionError
+=============================== warnings summary ===============================
+pelicun/tests/dl_calculation/e7/test_e7.py::test_dl_calculation_7
+  /workspace/work/pelicunx/pelicunDLML/pelicundlml/model/damage_model.py:466: PelicunWarning: 
+           [31mThe damage model does not provide damage information for the following component(s) in the asset model: ['structural.107.RES1.FIA.two_floors.no_basement.a_zone'].[0m
+  
+    self.log.warning(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED pelicun/tests/basic/test_base.py::test_run_input_specs - AssertionErro...
+1 failed, 380 passed, 1 warning in 18.56s
+
+legacy check: failed = ['pelicun/tests/basic/test_base.py::test_run_input_specs'] | unexpected = []
