@@ -78,8 +78,13 @@ routine for regression comparison.
 
 ## Known limitations
 
-* Python 3.15: dependencies have no wheels yet; source builds were attempted and
-  are documented in `docs/python315.md`.
+* Python 3.15: pandas 2.3.3 and numexpr 2.14.2 have no cp315 wheels yet. Built
+  from source the full suite passes (1019 passed, 1 skipped), but 3.15 is not
+  declared supported until those wheels exist -- see `docs/python315.md`.
+* With the legacy name shim, the unmodified upstream suite passes 380/381; the one
+  difference is by design (the install folder is `pelicundlml`, not `pelicun`).
+* `compat.mvn` is 2-10x slower per call than the old Fortran routine for small
+  dimensions (fixed budget, see `docs/validation.md`).
 * `compat.mvn.mvndst` uses a fixed point budget (20 000, the Fortran default was
   2 000) so the censored-fit objective is smooth; results are reproducible
   bit-for-bit, whereas the Fortran routine was not.

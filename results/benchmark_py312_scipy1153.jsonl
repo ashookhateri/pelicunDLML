@@ -1,0 +1,2 @@
+{"backend": "legacy", "mvndst_ms_n2": 0.01, "mvndst_ms_n5": 0.5, "mvndst_ms_n10": 8.51, "censored_fit_s_n2": 0.06, "censored_fit_s_n3": 0.13, "censored_fit_s_n4": 0.46}
+{"backend": "public", "mvndst_ms_n2": 0.23, "mvndst_ms_n5": 4.73, "mvndst_ms_n10": 10.84, "censored_fit_s_n2": 0.1, "censored_fit_s_n3": 0.51, "censored_fit_s_n4": 0.84}

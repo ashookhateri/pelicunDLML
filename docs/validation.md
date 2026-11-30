@@ -27,13 +27,23 @@ References share no code with compat.mvn.
 Acceptance is the original MVNDST contract `|p - ref| <= max(3*err, 2e-5)`
 (5e-5 for near-singular); no tolerance was widened to make a test pass.
 
-Speed of `mvndst` with the default budget: 0.7 ms (n=2), 7.9 ms (n=5),
-20 ms (n=10) per call.
+## Speed (py3.12, SciPy 1.15.3, same machine, `results/benchmark_py312_scipy1153.jsonl`)
+
+| | Fortran (legacy) | compat.mvn (public) |
+|---|---|---|
+| `mvndst` n=2 / 5 / 10 | 0.01 / 0.5 / 8.5 ms | 0.23 / 4.7 / 10.8 ms |
+| censored fit n=2 / 3 / 4 | 0.06 / 0.13 / 0.46 s | 0.10 / 0.51 / 0.84 s |
+
+The Fortran routine stops early once its (random) error estimate is met, so it is
+faster per call; compat.mvn always spends its fixed budget so that the fit's
+objective is smooth and repeatable. On the stage-4 fit sample the Fortran
+objective was noisy and the optimiser needed many more iterations (6.7 s vs
+1.0 s); on the benchmark samples above the fit is 1.8-3.9x slower with
+compat.mvn. Either way the cost is well below a second per fit.
 
 ## 3. Censored fit (`test_censored_fit_regression.py`)
 2 variables: 4e-8 from the original. 3-4 variables: ~4 %, inside the original
-routine's own 2-4 % spread under a change of point budget. 4-variable fit
-6.7 s -> 1.0 s.
+routine's own 2-4 % spread under a change of point budget.
 
 ## 4. Example e7 (Hazus hurricane + flood) against real upstream
 Upstream pelicun at the same commit, SciPy 1.15.3 (Fortran MVN) versus
