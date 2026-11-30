@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pelicunDLML"
+version = "0.1.0.dev0"
+description = "pelicun and the SimCenter Damage and Loss Model Library merged into one package"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "BSD-3-Clause"}
+authors = [{name = "PelicunDLML contributors"}]
+maintainers = [{name = "PelicunDLML contributors"}]
+keywords = ["pelicun", "dlml", "fema-p-58", "hazus", "fragility", "seismic-loss", "natural-hazards"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: BSD License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+# Upper caps are only kept where a release has not been validated yet.
+# scipy: no cap -- pelicundlml no longer uses the private scipy.stats._mvn.
+dependencies = [
+    "numpy>=1.23,<3.0",
+    "scipy>=1.8.0",
+    "pandas>=2.2.3,<3.0",
+    "colorama>=0.4.0,<0.5.0",
+    "numexpr>=2.8,<3.0",
+    "jsonschema>=4.22.0,<5.0",
+    "tqdm>=4.60.0,<5.0",
+    "joblib>=1.2.0,<2.0",
+    "scikit-learn>=1.0.0,<2.0",
+]
+
+[project.optional-dependencies]
+explorer = [
+    "streamlit>=1.58.0",
+    "plotly",
+    "colorlover",
+    "qdrant-client[fastembed]>=1.14.0",
+]
+test = ["pytest", "pytest-xdist", "pytest-cov", "pytest-socket", "glob2"]
+legacy = ["pelicundlml-legacy-pelicun", "pelicundlml-legacy-dlml"]
+
+[project.scripts]
+pelicundlml = "pelicundlml.cli:main"
+pelicundlml-dlml = "pelicundlml.dlml.cli:main"
+
+[project.urls]
+"Upstream pelicun" = "https://github.com/NHERI-SimCenter/pelicun"
+"Upstream DLML" = "https://github.com/NHERI-SimCenter/DamageAndLossModelLibrary"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["pelicundlml*"]
+namespaces = false
+
+# Data live in folders that are not Python packages (names with spaces), so
+# they are listed with recursive globs from the package that owns them.
+[tool.setuptools.package-data]
+"pelicundlml" = ["settings/*.json", "resources/*.json", "examples/**/*", "tests/**/*"]
+"pelicundlml.dlml" = ["data/**/*.csv", "data/**/*.json", "data/**/*.py", "web/**/*"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["**/__pycache__/*", "*.pyc"]
+
+[tool.pytest.ini_options]
+testpaths = ["pelicundlml/tests", "tests"]

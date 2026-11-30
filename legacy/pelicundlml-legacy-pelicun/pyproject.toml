@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pelicundlml-legacy-pelicun"
+version = "0.1.0.dev0"
+description = "Optional legacy import name `pelicun` for pelicunDLML (pelicun 3.x API)"
+requires-python = ">=3.10"
+license = {text = "BSD-3-Clause"}
+dependencies = ["pelicunDLML==0.1.0.dev0"]
+
+[project.scripts]
+pelicun = "pelicun.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pelicun*"]

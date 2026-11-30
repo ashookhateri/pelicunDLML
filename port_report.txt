@@ -1,0 +1,736 @@
+pelicundlml/__main__.py:41
+  - from pelicun.cli import main
+  + from pelicundlml.cli import main
+pelicundlml/assessment.py:52
+  - from dlml import __version__ as dlml_version
+  + from pelicundlml.dlml import __version__ as dlml_version
+pelicundlml/assessment.py:54
+  - from pelicun import base, file_io, model, uq
+  + from pelicundlml import base, file_io, model, uq
+pelicundlml/assessment.py:55
+  - from pelicun.__init__ import __version__ as pelicun_version
+  + from pelicundlml.__init__ import __version__ as pelicun_version
+pelicundlml/assessment.py:56
+  - from pelicun.base import get
+  + from pelicundlml.base import get
+pelicundlml/assessment.py:57
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/assessment.py:60
+  -     from pelicun.base import Logger
+  +     from pelicundlml.base import Logger
+pelicundlml/auto.py:50
+  - from pelicun import file_io
+  + from pelicundlml import file_io
+pelicundlml/base.py:67
+  - from dlml import vocabulary
+  + from pelicundlml.dlml import vocabulary
+pelicundlml/base.py:70
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/base.py:76
+  -     from pelicun.assessment import AssessmentBase
+  +     from pelicundlml.assessment import AssessmentBase
+pelicundlml/cli.py:44
+  - from pelicun.tools.regional_sim import regional_sim
+  + from pelicundlml.tools.regional_sim import regional_sim
+pelicundlml/dlml/__init__.py:12
+  - from dlml._catalog import DatasetFileNotFoundError, UnknownDatasetError
+  + from pelicundlml.dlml._catalog import DatasetFileNotFoundError, UnknownDatasetError
+pelicundlml/dlml/__init__.py:13
+  - from dlml.api import (
+  + from pelicundlml.dlml.api import (
+pelicundlml/dlml/__init__.py:27
+  - from dlml.vocabulary import (
+  + from pelicundlml.dlml.vocabulary import (
+pelicundlml/dlml/__init__.py:36
+  -     __version__ = metadata.version('simcenter-dlml')
+  +     __version__ = _upstream_dlml_version()
+pelicundlml/dlml/_catalog.py:63
+  -     return cast(Path, resources.files('dlml') / 'data')
+  +     return cast(Path, resources.files('pelicundlml.dlml') / 'data')
+pelicundlml/dlml/api.py:25
+  - from dlml import _catalog
+  + from pelicundlml.dlml import _catalog
+pelicundlml/dlml/api.py:26
+  - from dlml._tabular import convert_to_MultiIndex, load_tabular
+  + from pelicundlml.dlml._tabular import convert_to_MultiIndex, load_tabular
+pelicundlml/dlml/cli.py:25
+  - from dlml import api
+  + from pelicundlml.dlml import api
+pelicundlml/dlml/cli.py:49
+  -     return Path(str(resources.files('dlml.web'))) / 'app.py'
+  +     return Path(str(resources.files('pelicundlml.dlml.web'))) / 'app.py'
+pelicundlml/dlml/cli.py:98
+  -         module = importlib.import_module('dlml.web.st_search.semantic_index')
+  +         module = importlib.import_module('pelicundlml.dlml.web.st_search.semantic_index')
+pelicundlml/dlml/data/flood/building/portfolio/Hazus v6.1/pelicun_config.py:46
+  - from pelicun import base
+  + from pelicundlml import base
+pelicundlml/dlml/data/seismic/power_network/portfolio/Hazus v5.1/pelicun_config.py:47
+  - import pelicun
+  + import pelicundlml as pelicun
+pelicundlml/dlml/data/seismic/transportation_network/portfolio/Hazus v5.1/pelicun_config.py:47
+  - import pelicun
+  + import pelicundlml as pelicun
+pelicundlml/dlml/data/seismic/transportation_network/portfolio/Hazus v5.1/pelicun_config.py:48
+  - from pelicun.assessment import DLCalculationAssessment
+  + from pelicundlml.assessment import DLCalculationAssessment
+pelicundlml/dlml/data/seismic/water_network/portfolio/Hazus v6.1/pelicun_config.py:47
+  - import pelicun
+  + import pelicundlml as pelicun
+pelicundlml/dlml/web/app.py:21
+  - from dlml.web.st_ui.branding import (
+  + from pelicundlml.dlml.web.st_ui.branding import (
+pelicundlml/dlml/web/app.py:26
+  - from dlml.web.st_ui.sidebar import render_sidebar
+  + from pelicundlml.dlml.web.st_ui.sidebar import render_sidebar
+pelicundlml/dlml/web/app.py:27
+  - from dlml.web.st_ui.theme import apply_theme
+  + from pelicundlml.dlml.web.st_ui.theme import apply_theme
+pelicundlml/dlml/web/pages/1_Browse_and_Search.py:19
+  - from dlml.web.st_ui.theme import apply_theme
+  + from pelicundlml.dlml.web.st_ui.theme import apply_theme
+pelicundlml/dlml/web/pages/1_Browse_and_Search.py:20
+  - from dlml.web.st_ui.sidebar import render_sidebar
+  + from pelicundlml.dlml.web.st_ui.sidebar import render_sidebar
+pelicundlml/dlml/web/pages/1_Browse_and_Search.py:21
+  - from dlml.web.st_ui.main_page import render_main_page
+  + from pelicundlml.dlml.web.st_ui.main_page import render_main_page
+pelicundlml/dlml/web/st_core/component.py:38
+  -     from dlml.web.st_core.component import render_component_leaf, render_wind_component_leaf
+  +     from pelicundlml.dlml.web.st_core.component import render_component_leaf, render_wind_component_leaf
+pelicundlml/dlml/web/st_core/component.py:39
+  -     from dlml.web.st_core.component import render_component_leaf_button
+  +     from pelicundlml.dlml.web.st_core.component import render_component_leaf_button
+pelicundlml/dlml/web/st_core/component.py:40
+  -     from dlml.web.st_core.component import render_added_components_list
+  +     from pelicundlml.dlml.web.st_core.component import render_added_components_list
+pelicundlml/dlml/web/st_core/component.py:64
+  - from dlml.web.st_visuals.figures import (
+  + from pelicundlml.dlml.web.st_visuals.figures import (
+pelicundlml/dlml/web/st_core/component.py:69
+  - from dlml.web.st_visuals.helpers_visual import (
+  + from pelicundlml.dlml.web.st_visuals.helpers_visual import (
+pelicundlml/dlml/web/st_core/component.py:74
+  - from dlml.web.st_core.downloads import render_download_section
+  + from pelicundlml.dlml.web.st_core.downloads import render_download_section
+pelicundlml/dlml/web/st_core/component.py:75
+  - from dlml.web.st_ui.theme import is_dark
+  + from pelicundlml.dlml.web.st_ui.theme import is_dark
+pelicundlml/dlml/web/st_core/component.py:984
+  -         from dlml.web.st_core.component import render_added_components_list
+  +         from pelicundlml.dlml.web.st_core.component import render_added_components_list
+pelicundlml/dlml/web/st_core/downloads.py:29
+  -     from dlml.web.st_core.downloads import render_download_section
+  +     from pelicundlml.dlml.web.st_core.downloads import render_download_section
+pelicundlml/dlml/web/st_search/search_ui.py:36
+  - from dlml.web.st_search.semantic_index import (
+  + from pelicundlml.dlml.web.st_search.semantic_index import (
+pelicundlml/dlml/web/st_search/search_ui.py:41
+  - from dlml.web.st_core.component import add_component, is_component_added
+  + from pelicundlml.dlml.web.st_core.component import add_component, is_component_added
+pelicundlml/dlml/web/st_search/search_ui.py:42
+  - from dlml.web.st_visuals.helpers_visual import load_full_json
+  + from pelicundlml.dlml.web.st_visuals.helpers_visual import load_full_json
+pelicundlml/dlml/web/st_search/search_ui.py:43
+  - from dlml.web.st_visuals.tree_visuals import (
+  + from pelicundlml.dlml.web.st_visuals.tree_visuals import (
+pelicundlml/dlml/web/st_search/search_ui.py:316
+  -     from dlml.web.st_core.component import render_component_leaf_button, render_consequence_leaf
+  +     from pelicundlml.dlml.web.st_core.component import render_component_leaf_button, render_consequence_leaf
+pelicundlml/dlml/web/st_search/semantic_index.py:64
+  - from dlml._catalog import data_root
+  + from pelicundlml.dlml._catalog import data_root
+pelicundlml/dlml/web/st_ui/branding.py:94
+  -     from dlml.web.st_ui.theme import render_theme_toggle
+  +     from pelicundlml.dlml.web.st_ui.theme import render_theme_toggle
+pelicundlml/dlml/web/st_ui/main_page.py:2
+  - from dlml.web.st_search.search_ui import render_search_and_library
+  + from pelicundlml.dlml.web.st_search.search_ui import render_search_and_library
+pelicundlml/dlml/web/st_ui/main_page.py:3
+  - from dlml.web.st_ui.branding import render_top_bar
+  + from pelicundlml.dlml.web.st_ui.branding import render_top_bar
+pelicundlml/dlml/web/st_ui/main_page.py:4
+  - from dlml.web.st_ui.theme import use_full_width
+  + from pelicundlml.dlml.web.st_ui.theme import use_full_width
+pelicundlml/dlml/web/st_ui/sidebar.py:2
+  - from dlml.web.st_core.component import render_added_components_list
+  + from pelicundlml.dlml.web.st_core.component import render_added_components_list
+pelicundlml/dlml/web/st_visuals/figures.py:14
+  - from dlml.web.st_visuals.helpers_visual import load_consequence_df, load_fragility_df
+  + from pelicundlml.dlml.web.st_visuals.helpers_visual import load_consequence_df, load_fragility_df
+pelicundlml/dlml/web/st_visuals/helpers_visual.py:6
+  - from dlml import convert_to_MultiIndex
+  + from pelicundlml.dlml import convert_to_MultiIndex
+pelicundlml/dlml/web/st_visuals/tree_visuals.py:46
+  - from dlml import convert_to_MultiIndex
+  + from pelicundlml.dlml import convert_to_MultiIndex
+pelicundlml/dlml/web/st_visuals/tree_visuals.py:50
+  - from dlml.web.st_search.semantic_index import (
+  + from pelicundlml.dlml.web.st_search.semantic_index import (
+pelicundlml/dlml/web/st_visuals/tree_visuals.py:55
+  - from dlml.web.st_core.component import (
+  + from pelicundlml.dlml.web.st_core.component import (
+pelicundlml/dlml/web/st_visuals/tree_visuals.py:62
+  - from dlml.web.st_visuals.helpers_visual import load_consequence_df
+  + from pelicundlml.dlml.web.st_visuals.helpers_visual import load_consequence_df
+pelicundlml/file_io.py:49
+  - import dlml
+  + from pelicundlml import dlml
+pelicundlml/file_io.py:53
+  - from pelicun import base
+  + from pelicundlml import base
+pelicundlml/model/__init__.py:40
+  - from pelicun.model.asset_model import AssetModel
+  + from pelicundlml.model.asset_model import AssetModel
+pelicundlml/model/__init__.py:41
+  - from pelicun.model.damage_model import DamageModel, DamageModel_DS
+  + from pelicundlml.model.damage_model import DamageModel, DamageModel_DS
+pelicundlml/model/__init__.py:42
+  - from pelicun.model.demand_model import DemandModel
+  + from pelicundlml.model.demand_model import DemandModel
+pelicundlml/model/__init__.py:43
+  - from pelicun.model.loss_model import (
+  + from pelicundlml.model.loss_model import (
+pelicundlml/model/__init__.py:48
+  - from pelicun.model.pelicun_model import PelicunModel
+  + from pelicundlml.model.pelicun_model import PelicunModel
+pelicundlml/model/asset_model.py:52
+  - from pelicun import base, file_io, uq
+  + from pelicundlml import base, file_io, uq
+pelicundlml/model/asset_model.py:53
+  - from pelicun.model.pelicun_model import PelicunModel
+  + from pelicundlml.model.pelicun_model import PelicunModel
+pelicundlml/model/asset_model.py:56
+  -     from pelicun.assessment import AssessmentBase
+  +     from pelicundlml.assessment import AssessmentBase
+pelicundlml/model/damage_model.py:53
+  - from pelicun import base, file_io, uq
+  + from pelicundlml import base, file_io, uq
+pelicundlml/model/damage_model.py:54
+  - from pelicun.model.demand_model import (
+  + from pelicundlml.model.demand_model import (
+pelicundlml/model/damage_model.py:59
+  - from pelicun.model.pelicun_model import PelicunModel
+  + from pelicundlml.model.pelicun_model import PelicunModel
+pelicundlml/model/damage_model.py:62
+  -     from pelicun.assessment import AssessmentBase
+  +     from pelicundlml.assessment import AssessmentBase
+pelicundlml/model/damage_model.py:63
+  -     from pelicun.uq import RandomVariableRegistry
+  +     from pelicundlml.uq import RandomVariableRegistry
+pelicundlml/model/demand_model.py:54
+  - from pelicun import base, file_io, uq
+  + from pelicundlml import base, file_io, uq
+pelicundlml/model/demand_model.py:55
+  - from pelicun.model.pelicun_model import PelicunModel
+  + from pelicundlml.model.pelicun_model import PelicunModel
+pelicundlml/model/demand_model.py:58
+  -     from pelicun.assessment import AssessmentBase
+  +     from pelicundlml.assessment import AssessmentBase
+pelicundlml/model/loss_model.py:55
+  - from pelicun import base, file_io, uq
+  + from pelicundlml import base, file_io, uq
+pelicundlml/model/loss_model.py:56
+  - from pelicun.model.demand_model import (
+  + from pelicundlml.model.demand_model import (
+pelicundlml/model/loss_model.py:61
+  - from pelicun.model.pelicun_model import PelicunModel
+  + from pelicundlml.model.pelicun_model import PelicunModel
+pelicundlml/model/loss_model.py:62
+  - from pelicun.pelicun_warnings import InconsistentUnitsError
+  + from pelicundlml.pelicun_warnings import InconsistentUnitsError
+pelicundlml/model/loss_model.py:67
+  -     from pelicun.assessment import AssessmentBase
+  +     from pelicundlml.assessment import AssessmentBase
+pelicundlml/model/pelicun_model.py:50
+  - from pelicun import base, uq
+  + from pelicundlml import base, uq
+pelicundlml/model/pelicun_model.py:53
+  -     from pelicun.assessment import AssessmentBase
+  +     from pelicundlml.assessment import AssessmentBase
+pelicundlml/model/pelicun_model.py:54
+  -     from pelicun.base import Logger
+  +     from pelicundlml.base import Logger
+pelicundlml/tests/basic/reset_tests.py:99
+  -         msg = 'pelicun/tests/basic/data directory not found.'
+  +         msg = 'pelicundlml/tests/basic/data directory not found.'
+pelicundlml/tests/basic/test_assessment.py:51
+  - from pelicun import assessment, base
+  + from pelicundlml import assessment, base
+pelicundlml/tests/basic/test_assessment.py:52
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_assessment.py:53
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/basic/test_assessment.py:247
+  -                 'pelicun/tests/basic/data/assessment/'
+  +                 'pelicundlml/tests/basic/data/assessment/'
+pelicundlml/tests/basic/test_assessment.py:275
+  -                 'pelicun/tests/basic/data/assessment/'
+  +                 'pelicundlml/tests/basic/data/assessment/'
+pelicundlml/tests/basic/test_asset_model.py:52
+  - from pelicun import assessment
+  + from pelicundlml import assessment
+pelicundlml/tests/basic/test_asset_model.py:53
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_asset_model.py:54
+  - from pelicun.tests.basic.test_pelicun_model import TestPelicunModel
+  + from pelicundlml.tests.basic.test_pelicun_model import TestPelicunModel
+pelicundlml/tests/basic/test_asset_model.py:57
+  -     from pelicun.model.asset_model import AssetModel
+  +     from pelicundlml.model.asset_model import AssetModel
+pelicundlml/tests/basic/test_asset_model.py:113
+  -             'pelicun/tests/basic/data/model/test_AssetModel/CMP_marginals.csv',
+  +             'pelicundlml/tests/basic/data/model/test_AssetModel/CMP_marginals.csv',
+pelicundlml/tests/basic/test_asset_model.py:157
+  -             'pelicun/tests/basic/data/model/test_AssetModel/CMP_marginals_2.csv',
+  +             'pelicundlml/tests/basic/data/model/test_AssetModel/CMP_marginals_2.csv',
+pelicundlml/tests/basic/test_asset_model.py:218
+  -         cmp_marginals = 'pelicun/tests/basic/data/model/test_AssetModel/CMP'
+  +         cmp_marginals = 'pelicundlml/tests/basic/data/model/test_AssetModel/CMP'
+pelicundlml/tests/basic/test_asset_model.py:223
+  -             'pelicun/tests/basic/data/model/test_AssetModel/'
+  +             'pelicundlml/tests/basic/data/model/test_AssetModel/'
+pelicundlml/tests/basic/test_asset_model.py:234
+  -             'pelicun/tests/basic/data/model/test_AssetModel/'
+  +             'pelicundlml/tests/basic/data/model/test_AssetModel/'
+pelicundlml/tests/basic/test_asset_model.py:300
+  -             'pelicun/tests/basic/data/model/test_AssetModel/CMP_marginals.csv',
+  +             'pelicundlml/tests/basic/data/model/test_AssetModel/CMP_marginals.csv',
+pelicundlml/tests/basic/test_auto.py:50
+  - from pelicun.auto import auto_populate
+  + from pelicundlml.auto import auto_populate
+pelicundlml/tests/basic/test_auto.py:80
+  -     with patch('pelicun.base.pelicun_path', '/expected/path'), patch(
+  +     with patch('pelicundlml.base.pelicun_path', '/expected/path'), patch(
+pelicundlml/tests/basic/test_auto.py:139
+  -     with patch('pelicun.base.pelicun_path', '/expected/path'), patch(
+  +     with patch('pelicundlml.base.pelicun_path', '/expected/path'), patch(
+pelicundlml/tests/basic/test_base.py:59
+  - from pelicun import base
+  + from pelicundlml import base
+pelicundlml/tests/basic/test_base.py:60
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_base.py:407
+  - from pelicun.base import Logger
+  + from pelicundlml.base import Logger
+pelicundlml/tests/basic/test_base.py:977
+  -     assert Path(base.pelicun_path).name == 'pelicun'
+  +     assert Path(base.pelicun_path).name == 'pelicundlml'
+pelicundlml/tests/basic/test_base.py:1092
+  -         'pelicun/tests/basic/data/base/test_parse_units/additional_units_a.json'
+  +         'pelicundlml/tests/basic/data/base/test_parse_units/additional_units_a.json'
+pelicundlml/tests/basic/test_base.py:1105
+  -     invalid_json_file = 'pelicun/tests/basic/data/base/test_parse_units/invalid.json'
+  +     invalid_json_file = 'pelicundlml/tests/basic/data/base/test_parse_units/invalid.json'
+pelicundlml/tests/basic/test_base.py:1115
+  -         'pelicun/tests/basic/data/base/test_parse_units/duplicate2.json'
+  +         'pelicundlml/tests/basic/data/base/test_parse_units/duplicate2.json'
+pelicundlml/tests/basic/test_base.py:1125
+  -         'pelicun/tests/basic/data/base/test_parse_units/not_float.json'
+  +         'pelicundlml/tests/basic/data/base/test_parse_units/not_float.json'
+pelicundlml/tests/basic/test_base.py:1133
+  -         'pelicun/tests/basic/data/base/test_parse_units/not_dict.json'
+  +         'pelicundlml/tests/basic/data/base/test_parse_units/not_dict.json'
+pelicundlml/tests/basic/test_cli.py:47
+  - from pelicun.cli import main
+  + from pelicundlml.cli import main
+pelicundlml/tests/basic/test_cli.py:85
+  -         [sys.executable, '-m', 'pelicun', 'dlml', 'update', 'latest'],
+  +         [sys.executable, '-m', 'pelicundlml', 'dlml', 'update', 'latest'],
+pelicundlml/tests/basic/test_damage_model.py:53
+  - from pelicun import base, uq
+  + from pelicundlml import base, uq
+pelicundlml/tests/basic/test_damage_model.py:54
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_damage_model.py:55
+  - from pelicun.model.damage_model import (
+  + from pelicundlml.model.damage_model import (
+pelicundlml/tests/basic/test_damage_model.py:61
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/basic/test_damage_model.py:62
+  - from pelicun.tests.basic.test_pelicun_model import TestPelicunModel
+  + from pelicundlml.tests.basic.test_pelicun_model import TestPelicunModel
+pelicundlml/tests/basic/test_damage_model.py:65
+  -     from pelicun.assessment import Assessment
+  +     from pelicundlml.assessment import Assessment
+pelicundlml/tests/basic/test_damage_model.py:92
+  -             'pelicun/tests/basic/data/model/test_DamageModel/'
+  +             'pelicundlml/tests/basic/data/model/test_DamageModel/'
+pelicundlml/tests/basic/test_damage_model.py:243
+  -             'pelicun/tests/basic/data/model/test_DamageModel/'
+  +             'pelicundlml/tests/basic/data/model/test_DamageModel/'
+pelicundlml/tests/basic/test_damage_model.py:1113
+  -                     'pelicun/tests/basic/data/model/test_DamageModel/'
+  +                     'pelicundlml/tests/basic/data/model/test_DamageModel/'
+pelicundlml/tests/basic/test_demand_model.py:54
+  - from pelicun.assessment import Assessment
+  + from pelicundlml.assessment import Assessment
+pelicundlml/tests/basic/test_demand_model.py:55
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_demand_model.py:56
+  - from pelicun.model.demand_model import (
+  + from pelicundlml.model.demand_model import (
+pelicundlml/tests/basic/test_demand_model.py:61
+  - from pelicun.tests.basic.test_model import TestModelModule
+  + from pelicundlml.tests.basic.test_model import TestModelModule
+pelicundlml/tests/basic/test_demand_model.py:75
+  -             'pelicun/tests/basic/data/model/'
+  +             'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_demand_model.py:110
+  -             'pelicun/tests/basic/data/model/'
+  +             'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_demand_model.py:123
+  -             'pelicun/tests/basic/data/model/'
+  +             'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_demand_model.py:136
+  -             'pelicun/tests/basic/data/model/'
+  +             'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_demand_model.py:480
+  -             'pelicun/tests/basic/data/model/'
+  +             'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_demand_model.py:549
+  -                 'pelicun/tests/basic/data/model/test_DemandModel/'
+  +                 'pelicundlml/tests/basic/data/model/test_DemandModel/'
+pelicundlml/tests/basic/test_demand_model.py:572
+  -                 'pelicun/tests/basic/data/model/test_DemandModel/'
+  +                 'pelicundlml/tests/basic/data/model/test_DemandModel/'
+pelicundlml/tests/basic/test_demand_model.py:721
+  -                 'pelicun/tests/basic/data/model/test_DemandModel/'
+  +                 'pelicundlml/tests/basic/data/model/test_DemandModel/'
+pelicundlml/tests/basic/test_file_io.py:48
+  - import dlml
+  + from pelicundlml import dlml
+pelicundlml/tests/basic/test_file_io.py:53
+  - from pelicun import base, file_io
+  + from pelicundlml import base, file_io
+pelicundlml/tests/basic/test_file_io.py:54
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/basic/test_file_io.py:293
+  -     filepath = 'pelicun/tests/basic/data/file_io/test_load_data/units.csv'
+  +     filepath = 'pelicundlml/tests/basic/data/file_io/test_load_data/units.csv'
+pelicundlml/tests/basic/test_file_io.py:309
+  -     filepath = 'pelicun/tests/basic/data/file_io/test_load_data/no_units.csv'
+  +     filepath = 'pelicundlml/tests/basic/data/file_io/test_load_data/no_units.csv'
+pelicundlml/tests/basic/test_file_io.py:314
+  -     filepath = 'pelicun/tests/basic/data/file_io/test_load_data/orient_1.csv'
+  +     filepath = 'pelicundlml/tests/basic/data/file_io/test_load_data/orient_1.csv'
+pelicundlml/tests/basic/test_file_io.py:324
+  -     filepath = 'pelicun/tests/basic/data/file_io/test_load_data/orient_1_units.csv'
+  +     filepath = 'pelicundlml/tests/basic/data/file_io/test_load_data/orient_1_units.csv'
+pelicundlml/tests/basic/test_file_io.py:352
+  -         file_io.load_from_file('pelicun/base.py')
+  +         file_io.load_from_file('pelicundlml/base.py')
+pelicundlml/tests/basic/test_loss_model.py:53
+  - from pelicun import file_io, model, uq
+  + from pelicundlml import file_io, model, uq
+pelicundlml/tests/basic/test_loss_model.py:54
+  - from pelicun.assessment import Assessment
+  + from pelicundlml.assessment import Assessment
+pelicundlml/tests/basic/test_loss_model.py:55
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_loss_model.py:56
+  - from pelicun.model.loss_model import (
+  + from pelicundlml.model.loss_model import (
+pelicundlml/tests/basic/test_loss_model.py:63
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/basic/test_loss_model.py:64
+  - from pelicun.tests.basic.test_pelicun_model import TestPelicunModel
+  + from pelicundlml.tests.basic.test_pelicun_model import TestPelicunModel
+pelicundlml/tests/basic/test_loss_model.py:69
+  -     from pelicun.model.asset_model import AssetModel
+  +     from pelicundlml.model.asset_model import AssetModel
+pelicundlml/tests/basic/test_loss_model.py:438
+  -                     'pelicun/tests/basic/data/model/'
+  +                     'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_loss_model.py:442
+  -                     'pelicun/tests/basic/data/model/'
+  +                     'pelicundlml/tests/basic/data/model/'
+pelicundlml/tests/basic/test_loss_model.py:596
+  -             'pelicun/tests/basic/data/model/test_LossModel/scaling_specification.csv'
+  +             'pelicundlml/tests/basic/data/model/test_LossModel/scaling_specification.csv'
+pelicundlml/tests/basic/test_loss_model.py:601
+  -                 'pelicun/tests/basic/data/model/test_LossModel/scaled_losses_ds.csv',
+  +                 'pelicundlml/tests/basic/data/model/test_LossModel/scaled_losses_ds.csv',
+pelicundlml/tests/basic/test_loss_model.py:623
+  -                 'pelicun/tests/basic/data/model/test_LossModel/scaled_losses_lf.csv',
+  +                 'pelicundlml/tests/basic/data/model/test_LossModel/scaled_losses_lf.csv',
+pelicundlml/tests/basic/test_model.py:49
+  - from pelicun import assessment
+  + from pelicundlml import assessment
+pelicundlml/tests/basic/test_pelicun_model.py:51
+  - from pelicun import model
+  + from pelicundlml import model
+pelicundlml/tests/basic/test_pelicun_model.py:52
+  - from pelicun.tests.basic.test_model import TestModelModule
+  + from pelicundlml.tests.basic.test_model import TestModelModule
+pelicundlml/tests/basic/test_pelicun_model.py:55
+  -     from pelicun.assessment import Assessment
+  +     from pelicundlml.assessment import Assessment
+pelicundlml/tests/basic/test_pelicun_model.py:56
+  -     from pelicun.model.pelicun_model import PelicunModel
+  +     from pelicundlml.model.pelicun_model import PelicunModel
+pelicundlml/tests/basic/test_uq.py:56
+  - from dlml import vocabulary
+  + from pelicundlml.dlml import vocabulary
+pelicundlml/tests/basic/test_uq.py:63
+  - from pelicun import uq
+  + from pelicundlml import uq
+pelicundlml/tests/basic/test_uq.py:64
+  - from pelicun.base import ensure_value
+  + from pelicundlml.base import ensure_value
+pelicundlml/tests/basic/test_uq.py:65
+  - from pelicun.tests.util import export_pickle, import_pickle
+  + from pelicundlml.tests.util import export_pickle, import_pickle
+pelicundlml/tests/basic/test_uq.py:1607
+  -         'pelicun/tests/basic/data/uq/test_random_variable_set_apply_correlation'
+  +         'pelicundlml/tests/basic/data/uq/test_random_variable_set_apply_correlation'
+pelicundlml/tests/basic/test_uq.py:1681
+  -         'pelicun/tests/basic/data/uq/test_random_variable_set_orthotope_density'
+  +         'pelicundlml/tests/basic/data/uq/test_random_variable_set_orthotope_density'
+pelicundlml/tests/basic/test_uq.py:1741
+  -         'pelicun/tests/basic/data/uq/test_RandomVariableRegistry_generate_sample'
+  +         'pelicundlml/tests/basic/data/uq/test_RandomVariableRegistry_generate_sample'
+pelicundlml/tests/dl_calculation/e1/test_e1.py:45
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e1/test_e1.py:46
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e1_no_autopop/test_e1.py:45
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e2/test_e2.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e2/test_e2.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e3/test_e3.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e3/test_e3.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e4/test_e4.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e4/test_e4.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e5/test_e5.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e5/test_e5.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e6/test_e6.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e6/test_e6.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e7/test_e7.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e8/test_e8.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e8/test_e8.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/dl_calculation/e9/test_e9.py:47
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/dl_calculation/e9/test_e9.py:48
+  - from pelicun.tools.DL_calculation import run_pelicun
+  + from pelicundlml.tools.DL_calculation import run_pelicun
+pelicundlml/tests/tools/test_regional_sim.py:51
+  - from pelicun.tools import regional_sim
+  + from pelicundlml.tools import regional_sim
+pelicundlml/tests/validation/v0/test_validation_0.py:51
+  - from pelicun import assessment, file_io
+  + from pelicundlml import assessment, file_io
+pelicundlml/tests/validation/v0/test_validation_0.py:89
+  -         'pelicun/tests/validation/v0/data/CMP_marginals.csv', index_col=0
+  +         'pelicundlml/tests/validation/v0/data/CMP_marginals.csv', index_col=0
+pelicundlml/tests/validation/v0/test_validation_0.py:112
+  -         'pelicun/tests/validation/v0/data/loss_functions.csv',
+  +         'pelicundlml/tests/validation/v0/data/loss_functions.csv',
+pelicundlml/tests/validation/v1/test_validation_1.py:50
+  - from pelicun import assessment, file_io
+  + from pelicundlml import assessment, file_io
+pelicundlml/tests/validation/v1/test_validation_1.py:91
+  -         'pelicun/tests/validation/v1/data/CMP_marginals.csv', index_col=0
+  +         'pelicundlml/tests/validation/v1/data/CMP_marginals.csv', index_col=0
+pelicundlml/tests/validation/v1/test_validation_1.py:104
+  -         'pelicun/tests/validation/v1/data/damage_db.csv',
+  +         'pelicundlml/tests/validation/v1/data/damage_db.csv',
+pelicundlml/tests/validation/v2/test_validation_2.py:48
+  - import pelicun
+  + import pelicundlml as pelicun
+pelicundlml/tests/validation/v2/test_validation_2.py:49
+  - from pelicun import assessment, file_io
+  + from pelicundlml import assessment, file_io
+pelicundlml/tests/validation/v2/test_validation_2.py:50
+  - from pelicun.pelicun_warnings import PelicunWarning
+  + from pelicundlml.pelicun_warnings import PelicunWarning
+pelicundlml/tests/validation/v2/test_validation_2.py:68
+  -         'pelicun/tests/validation/v2/data/demand_data.csv',
+  +         'pelicundlml/tests/validation/v2/data/demand_data.csv',
+pelicundlml/tests/validation/v2/test_validation_2.py:84
+  -         'pelicun/tests/validation/v2/data/additional_damage_db.csv',
+  +         'pelicundlml/tests/validation/v2/data/additional_damage_db.csv',
+pelicundlml/tests/validation/v2/test_validation_2.py:89
+  -         'pelicun/tests/validation/v2/data/additional_consequences.csv',
+  +         'pelicundlml/tests/validation/v2/data/additional_consequences.csv',
+pelicundlml/tests/validation/v2/test_validation_2.py:99
+  -         'pelicun/tests/validation/v2/data/additional_loss_functions.csv',
+  +         'pelicundlml/tests/validation/v2/data/additional_loss_functions.csv',
+pelicundlml/tests/validation/v2/test_validation_2.py:164
+  -         'pelicun/tests/validation/v2/data/CMP_marginals.csv', index_col=0
+  +         'pelicundlml/tests/validation/v2/data/CMP_marginals.csv', index_col=0
+pelicundlml/tools/DL_calculation.py:59
+  - from pelicun import base
+  + from pelicundlml import base
+pelicundlml/tools/DL_calculation.py:60
+  - from pelicun.assessment import DLCalculationAssessment
+  + from pelicundlml.assessment import DLCalculationAssessment
+pelicundlml/tools/DL_calculation.py:61
+  - from pelicun.auto import auto_populate
+  + from pelicundlml.auto import auto_populate
+pelicundlml/tools/DL_calculation.py:62
+  - from pelicun.base import (
+  + from pelicundlml.base import (
+pelicundlml/tools/DL_calculation.py:73
+  - from pelicun.file_io import resolve_default_dataset_path
+  + from pelicundlml.file_io import resolve_default_dataset_path
+pelicundlml/tools/DL_calculation.py:74
+  - from pelicun.pelicun_warnings import PelicunInvalidConfigError
+  + from pelicundlml.pelicun_warnings import PelicunInvalidConfigError
+pelicundlml/tools/regional_sim.py:56
+  - from pelicun.assessment import Assessment
+  + from pelicundlml.assessment import Assessment
+pelicundlml/tools/regional_sim.py:57
+  - from pelicun.auto import auto_populate
+  + from pelicundlml.auto import auto_populate
+pelicundlml/tools/regional_sim.py:58
+  - from pelicun.file_io import substitute_default_path
+  + from pelicundlml.file_io import substitute_default_path
+pelicundlml/tools/regional_sim.py:59
+  - from pelicun.tools.NNR import NNR
+  + from pelicundlml.tools.NNR import NNR
+pelicundlml/uq.py:50
+  - from scipy.stats._mvn import (
+  + from pelicundlml.compat.mvn import (
+pelicundlml/uq.py:57
+  -     from pelicun.base import Logger
+  +     from pelicundlml.base import Logger
+tests/dlml/test_api.py:16
+  - from dlml import (
+  + from pelicundlml.dlml import (
+tests/dlml/test_catalog.py:14
+  - from dlml._catalog import (
+  + from pelicundlml.dlml._catalog import (
+tests/dlml/test_cli.py:16
+  - from dlml import api, cli
+  + from pelicundlml.dlml import api, cli
+tests/dlml/test_data_format.py:25
+  - import dlml
+  + from pelicundlml import dlml
+tests/dlml/test_data_format.py:26
+  - from dlml import _catalog
+  + from pelicundlml.dlml import _catalog
+tests/dlml/test_data_scripts.py:45
+  - from dlml._catalog import data_root
+  + from pelicundlml.dlml._catalog import data_root
+tests/dlml/test_pelicun_equivalence.py:25
+  - import dlml
+  + from pelicundlml import dlml
+tests/dlml/test_pelicun_equivalence.py:26
+  - from dlml import _catalog
+  + from pelicundlml.dlml import _catalog
+tests/dlml/test_pelicun_equivalence.py:34
+  - import pelicun.base as pelicun_base
+  + import pelicundlml.base as pelicun_base
+tests/dlml/test_pelicun_equivalence.py:35
+  - import pelicun.file_io as pelicun_file_io
+  + import pelicundlml.file_io as pelicun_file_io
+tests/dlml/test_schemas.py:39
+  - from dlml._catalog import data_root
+  + from pelicundlml.dlml._catalog import data_root
+tests/dlml/test_tabular.py:14
+  - from dlml._tabular import (
+  + from pelicundlml.dlml._tabular import (
+tests/dlml/test_tabular.py:25
+  -     path = resources.files('dlml') / 'data'
+  +     path = resources.files('pelicundlml.dlml') / 'data'
+tests/dlml/test_vocabulary.py:11
+  - import dlml
+  + from pelicundlml import dlml
+tests/dlml/test_vocabulary.py:12
+  - from dlml import vocabulary
+  + from pelicundlml.dlml import vocabulary
+tests/dlml/test_wheel.py:24
+  - from dlml._catalog import data_root
+  + from pelicundlml.dlml._catalog import data_root
+tests/dlml/test_data_scripts.py [test patch]
+  - _ALWAYS_ALLOWED = frozenset({'pelicun',
+  + _ALWAYS_ALLOWED = frozenset({'pelicundlml',
+tests/dlml/test_pelicun_equivalence.py [test patch]
+  - if importlib.util.find_spec('pelicun') is None:
+  + if importlib.util.find_spec('pelicundlml') is None:
+tests/dlml/test_cli.py [test patch]
+  - repo_root = Path(__file__).resolve().parents[1]
+  + repo_root = Path(__file__).resolve().parents[2]
+tests/dlml/test_wheel.py [test patch]
+  - _REPO_ROOT = Path(__file__).resolve().parent.parent
+  + _REPO_ROOT = Path(__file__).resolve().parents[2]
+tests/dlml/test_wheel.py [test patch]
+  - _DATA_PREFIX = 'dlml/data/'
+  + _DATA_PREFIX = 'pelicundlml/dlml/data/'
+tests/dlml/test_wheel.py [test patch]
+  - 'dlml/__init__.py',
+        'dlml/api.py',
+        'dlml/vocabulary.py',
+        'dlml/_catalog.py',
+        'dlml/_tabular.py',
+        'dlml/web/__init__.py',
+        'dlml/web/app.py',
+  + 'pelicundlml/dlml/__init__.py',
+        'pelicundlml/dlml/api.py',
+        'pelicundlml/dlml/vocabulary.py',
+        'pelicundlml/dlml/_catalog.py',
+        'pelicundlml/dlml/_tabular.py',
+        'pelicundlml/dlml/web/__init__.py',
+        'pelicundlml/dlml/web/app.py',
+        'pelicundlml/uq.py',
+        'pelicundlml/compat/mvn.py',
+tests/dlml/test_wheel.py [test patch]
+  - if name.startswith('dlml/web/'):
+  + if name.startswith('pelicundlml/dlml/web/'):
+tests/dlml/test_wheel.py [test patch]
+  - if name.startswith('dlml/'):
+            assert name.endswith('.py'), f'non-code file in package: {name!r}'
+  + if name.startswith('pelicundlml/dlml/'):
+            assert name.endswith('.py'), f'non-code file in package: {name!r}'
+        elif name.startswith('pelicundlml/'):
+            continue  # the pelicun part (code, settings, test data): pelicun's own tests
+tests/dlml/test_wheel.py [test patch]
+  - lowered = name.lower()
+  + # pelicun's resources/dlml_resource_paths.json contains the token 'source_'
+        lowered = name.lower().replace('dlml_resource_paths.json', '')
+tests/dlml/test_wheel.py [test patch]
+  - _MAX_WHEEL_MB = 25
+  + _MAX_WHEEL_MB = 25  # pelicun adds < 1 MB

@@ -1,0 +1,61 @@
+"""Damage and Loss Model Library (dlml)."""
+
+from importlib import metadata
+
+from pelicundlml._version import DLML_UPSTREAM
+
+
+def _upstream_dlml_version() -> str:
+    """DLML release the vendored data and code come from."""
+    return DLML_UPSTREAM
+
+from pelicundlml.dlml._catalog import DatasetFileNotFoundError, UnknownDatasetError
+from pelicundlml.dlml.api import (
+    available_collections,
+    convert_to_MultiIndex,
+    get_consequence_repair,
+    get_file,
+    get_fragility,
+    get_loss_repair,
+    get_metadata,
+    get_parameters,
+    get_schema,
+    list_datasets,
+    validate_asset,
+    validate_assets,
+)
+from pelicundlml.dlml.vocabulary import (
+    DEMAND_TYPES,
+    DISTRIBUTION_FAMILIES,
+    EDP_TYPES,
+    UNIT_TYPES,
+    EDP_to_demand_type,
+)
+
+try:
+    __version__ = _upstream_dlml_version()
+except metadata.PackageNotFoundError:  # pragma: no cover
+    __version__ = '0.0.0+local'
+
+__all__ = [
+    'DEMAND_TYPES',
+    'DISTRIBUTION_FAMILIES',
+    'DatasetFileNotFoundError',
+    'EDP_TYPES',
+    'EDP_to_demand_type',
+    'UNIT_TYPES',
+    'UnknownDatasetError',
+    '__version__',
+    'available_collections',
+    'convert_to_MultiIndex',
+    'get_consequence_repair',
+    'get_file',
+    'get_fragility',
+    'get_loss_repair',
+    'get_metadata',
+    'get_parameters',
+    'get_schema',
+    'list_datasets',
+    'validate_asset',
+    'validate_assets',
+]
